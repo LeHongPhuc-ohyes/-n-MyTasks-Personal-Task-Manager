@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/screen_background"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="MyTasks"
+        android:textColor="@color/text_primary"
+        android:textSize="30sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Quản lý công việc cá nhân của bạn"
+        android:textColor="@color/text_secondary"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/textSummary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:background="@drawable/bg_summary"
+        android:padding="14dp"
+        android:text="Tổng: 0  •  Chưa xong: 0  •  Hoàn thành: 0"
+        android:textColor="@color/primary_dark"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/buttonAddTask"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="@color/primary"
+        android:text="+ Thêm công việc"
+        android:textAllCaps="false"
+        android:textColor="@android:color/white" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/buttonAll"
+            style="@style/FilterButton"
+            android:text="Tất cả" />
+
+        <Button
+            android:id="@+id/buttonPending"
+            style="@style/FilterButton"
+            android:text="Chưa xong" />
+
+        <Button
+            android:id="@+id/buttonCompleted"
+            style="@style/FilterButton"
+            android:text="Đã xong" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/textEmpty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:gravity="center"
+        android:text="Chưa có công việc nào.\nHãy nhấn “Thêm công việc” để bắt đầu."
+        android:textColor="@color/text_secondary"
+        android:textSize="15sp"
+        android:visibility="visible" />
+
+    <ListView
+        android:id="@+id/listTasks"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_weight="1"
+        android:divider="@color/divider"
+        android:dividerHeight="8dp"
+        android:scrollbars="vertical" />
+</LinearLayout>
